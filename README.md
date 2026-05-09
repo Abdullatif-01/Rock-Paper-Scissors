@@ -27,6 +27,3 @@ Players compete against the computer while the game tracks scores and displays t
 ## Author
 
 Abdullatif Traisi
-git clone YOUR_REPOSITORY_LINK
-cd rock-paper-scissors
-python main.py
